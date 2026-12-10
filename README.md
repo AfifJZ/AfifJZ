@@ -2,13 +2,9 @@
 
 Final-year Software Engineering student at Universiti Malaysia Terengganu (graduating 2027), currently interning at DoubleScape. Based in Malaysia.
 
-Most of my coursework is Java and Spring Boot web apps. In my own time I open up the devices I own and change how they work: I patch the firmware of my MP3 player, and I turned an old phone into a Bluetooth desk panel for my PC.
+Most of my coursework is Java and Spring Boot web apps. In my own time I take apart the devices I own and change how they work, like the old phone I turned into a Bluetooth desk panel for my PC.
 
 ### Projects
-
-**[echo-mini-firmware-mods](https://github.com/AfifJZ/echo-mini-firmware-mods)**
-Patches for the stock firmware of the Snowsky Echo Mini MP3 player (Rockchip RKnano, Cortex-M). I mapped the firmware in Ghidra, wrote a play queue (Play Next, Add to Queue, View Queue with remove and clear) in Thumb-2 assembly, and placed it in code space that I first checked was unused. A navy version of the dark theme recolours 55 images in place. A Python script rebuilds every build from the untouched stock image and fixes the checksum, and 142 tests run the patched code in the Unicorn emulator before anything goes on the player.
-`Python` `ARM Thumb-2` `Ghidra` `Unicorn`
 
 **[phonebox-bt-panel](https://github.com/AfifJZ/phonebox-bt-panel)**
 Turns a spare Android phone into a desk panel for a Windows PC, connected over Bluetooth only, with no USB cable and no Wi-Fi. The panel app, [PhoneBox](https://github.com/ersinkoc/phonebox), only talks over USB or Wi-Fi, so I wrote a bridge that carries its TCP traffic over one Bluetooth RFCOMM link: an Android app in Java (built without Gradle) and a C# program on the PC. I also added pages for launching PC apps, a deck of macro keys, and full-screen cards for Claude Code and Codex permission prompts. It started on my Redmi 9C, which I stripped of its phone apps with adb and locked down in device-owner mode. I found out the hard way that removing MIUI's Find Device app makes the phone crash-loop at boot.
@@ -36,7 +32,6 @@ Smaller ones: [ImageProcessingProject](https://github.com/AfifJZ/ImageProcessing
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-34A853?style=flat&logo=android&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Ghidra](https://img.shields.io/badge/Ghidra-D52A2A?style=flat)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ### Contact
