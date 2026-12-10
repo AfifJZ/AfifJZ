@@ -55,7 +55,7 @@ I mostly build web apps with Java and Spring Boot. In my own time I take apart t
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AfifJZ&theme=radical" alt="Top languages by repo" height="165">
 </p>
 
-<img src="https://streak-stats.demolab.com?user=AfifJZ&theme=radical&disable_animations=true" alt="GitHub streak">
+<img src="https://streak-stats.demolab.com?user=AfifJZ&theme=radical&disable_animations=true&hide_border=true" alt="GitHub streak">
 
 ### Contact
 
