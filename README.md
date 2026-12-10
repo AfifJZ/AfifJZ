@@ -48,6 +48,13 @@ I mostly build web apps with Java and Spring Boot. In my own time I take apart t
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=vscodium&logoColor=white)
 
+### GitHub stats
+
+<p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AfifJZ&theme=radical" alt="GitHub stats" height="165">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AfifJZ&theme=radical" alt="Top languages by repo" height="165">
+</p>
+
 ### Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/afif-zulkifli-41b820409)
